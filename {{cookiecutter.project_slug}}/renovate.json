@@ -98,7 +98,7 @@
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["before 5am on monday"],
-    "commitMessageAction": "Update",
+    "commitMessageAction": "update",
     "automerge": false,
     "labels": ["dependencies", "lock-file-maintenance"]
   },
@@ -108,6 +108,7 @@
   "prHourlyLimit": 0,
   "rebaseWhen": "conflicted",
   "semanticCommits": "enabled",
+  "commitMessageAction": "update",
   "commitMessagePrefix": "chore(deps):",
   "rangeStrategy": "bump",
   "vulnerabilityAlerts": {
