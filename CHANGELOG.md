@@ -66,6 +66,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Repository tooling now requires Python >=3.11 (`requires-python`, classifiers,
+  `uv.lock`, and the `validate-template`, `test-template`, and `scheduled-validation`
+  CI matrices). Python 3.10 resolved `filelock` 4.1.0, which OSV flags; the fix needs
+  Python >=3.11. Generated projects keep their own, broader Python range.
 - Cruft skip patterns moved from a runtime-written `.cruft.json` (silently overwritten
   by cruft on create) to `[tool.cruft] skip` in the generated `pyproject.toml`, which
   cruft reads at update time and preserves; removed the dead
