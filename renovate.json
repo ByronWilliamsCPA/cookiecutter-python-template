@@ -89,7 +89,8 @@
   "commitMessageAction": "update",
   "commitMessagePrefix": "chore(deps):",
   "lockFileMaintenance": {
-    "commitMessageAction": "update"
+    "commitMessageAction": "update",
+    "commitMessageTopic": "lock file"
   },
   "rangeStrategy": "bump",
   "vulnerabilityAlerts": {

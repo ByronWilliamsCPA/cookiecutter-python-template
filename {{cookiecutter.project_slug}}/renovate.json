@@ -99,6 +99,7 @@
     "enabled": true,
     "schedule": ["before 5am on monday"],
     "commitMessageAction": "update",
+    "commitMessageTopic": "lock file",
     "automerge": false,
     "labels": ["dependencies", "lock-file-maintenance"]
   },
