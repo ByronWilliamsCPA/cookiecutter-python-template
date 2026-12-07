@@ -86,7 +86,12 @@
   "prConcurrentLimit": 5,
   "rebaseWhen": "conflicted",
   "semanticCommits": "enabled",
+  "commitMessageAction": "update",
   "commitMessagePrefix": "chore(deps):",
+  "lockFileMaintenance": {
+    "commitMessageAction": "update",
+    "commitMessageTopic": "lock file"
+  },
   "rangeStrategy": "bump",
   "vulnerabilityAlerts": {
     "enabled": true,
