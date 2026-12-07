@@ -3,7 +3,7 @@ name = "cookiecutter-python-template"
 version = "0.1.0"
 description = "Modern Python cookiecutter template with UV, Ruff, and best practices"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [
     {name = "Byron Williams", email = "byron@example.com"},
@@ -14,7 +14,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -62,8 +61,9 @@ packages = ["hooks"]
 
 [tool.ruff]
 line-length = 88
-# py312 intentional: hooks only run on Python 3.12+; requires-python covers the
-# generated project's broader >=3.10 support range, not the hook runtime.
+# py312 intentional: hooks only run on Python 3.12+. requires-python (>=3.11) is
+# the floor for this repository's own tooling and lock file; generated projects
+# declare their own, broader Python range in the template pyproject.toml.
 target-version = "py312"
 src = ["hooks"]
 

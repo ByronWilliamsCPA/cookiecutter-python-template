@@ -28,7 +28,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
         config: [minimal, cli-app, api-service, ml-project, full-featured]
 
     steps:
@@ -212,9 +212,9 @@ jobs:
 
           ### Matrix Coverage
 
-          - **Python Versions:** 3.10, 3.11, 3.12, 3.13, 3.14
+          - **Python Versions:** 3.11, 3.12, 3.13, 3.14
           - **Configurations:** minimal, cli-app, api-service, ml-project, full-featured
-          - **Total Combinations:** 25
+          - **Total Combinations:** 20
 
           ### Next Steps
 

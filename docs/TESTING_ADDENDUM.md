@@ -97,7 +97,7 @@ Automated weekly testing runs every Monday at 9:00 AM UTC to catch regressions a
 ### Matrix Coverage
 
 ```
-Python Versions: 3.10, 3.11, 3.12, 3.13
+Python Versions: 3.11, 3.12, 3.13, 3.14
 Configurations: minimal, cli-app, api-service, ml-project, full-featured
 Total Combinations: 20
 ```
@@ -185,7 +185,9 @@ docker run -v $(pwd):/app python:3.10 sh -c "cd /app && uv run pytest -v"
 ```
 
 **In CI:**
-Both `test-template.yml` and `scheduled-validation.yml` test Python 3.10 automatically.
+The repository's own tooling and lock file require Python 3.11 or newer, so
+`test-template.yml` and `scheduled-validation.yml` run on Python 3.11 to 3.14 and
+no longer include 3.10. Generated projects still choose their own Python range.
 
 ### Common Python 3.10 Issues
 
